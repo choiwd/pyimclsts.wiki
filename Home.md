@@ -34,16 +34,3 @@ conn = n.tcp_interface('localhost', 6006)
 sub = n.subscriber(conn)
 ```
 Check `/example` for a better example.
-### Dev
-    - Build with 
-    ```shell
-    $ python3 -m build
-    ```
-    - Upload to PyPI with:
-    ```shell
-    $ python3 -m twine upload dist/*
-    ```
-    - You might need
-    ```shell
-    $ python3 -m pip install --upgrade twine
-    ```
